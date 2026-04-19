@@ -78,7 +78,7 @@ TOOLSETS = {
         "tools": ["web_search"],
         "includes": []
     },
-    
+
     "vision": {
         "description": "Image analysis and vision tools",
         "tools": ["vision_analyze"],
